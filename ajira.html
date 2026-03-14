@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Ajira Club — Learn. Earn. Grow.</title>
+  <meta name="description" content="Ajira Club — online lessons, mentorship and community." />
+  <style>
+    :root{--accent:#0ea5a4;--dark:#0f172a;--muted:#64748b}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,-apple-system,"Helvetica Neue",Arial;line-height:1.5;margin:0;color:#0f172a}
+    header{background-image:linear-gradient(rgba(2,6,23,0.55),rgba(2,6,23,0.55)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=60');background-size:cover;background-position:center;color:white;padding:6rem 1rem}
+    .container{max-width:1100px;margin:0 auto;padding:0 1rem}
+    h1{font-size:2.25rem;margin:0 0 .25rem}
+    p.lead{font-size:1.05rem;opacity:.95;margin:0 0 1rem}
+    nav{display:flex;gap:1rem;align-items:center;justify-content:flex-end}
+    .nav-brand{margin-right:auto;font-weight:700}
+    .btn{display:inline-block;background:var(--accent);color:white;padding:.6rem .9rem;border-radius:8px;text-decoration:none;font-weight:600}
+    main{padding:3rem 0}
+    .grid{display:grid;gap:1.25rem}
+    .cols-3{grid-template-columns:repeat(3,1fr)}
+    .cols-2{grid-template-columns:repeat(2,1fr)}
+    .card{background:white;border-radius:12px;padding:1rem;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    .course-title{font-weight:700;margin:0}
+    .gallery img{width:100%;height:200px;object-fit:cover;border-radius:8px}
+    form label{display:block;font-weight:600;margin:0.5rem 0 0.25rem}
+    input[type=text],input[type=email],select{width:100%;padding:.6rem;border-radius:8px;border:1px solid #e6eef2}
+    .footer{background:#0b1220;color:white;padding:2rem 1rem;margin-top:2rem}
+    @media (max-width:800px){.cols-3{grid-template-columns:1fr}.cols-2{grid-template-columns:1fr}.nav-mobile{display:block}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="nav-brand">Ajira Club</div>
+        <a class="btn" href="new.html">Enroll</a>
+      </nav>
+
+      <div style="max-width:720px;margin-top:2rem">
+        <h1>Ajira Club — Learn web skills, get paid</h1>
+        <p class="lead">Hands-on courses in HTML, CSS, JavaScript, Python and freelancing skills. Join the community, build a portfolio and start earning.</p>
+        <a class="btn" href="#courses">See courses</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card" style="margin-bottom:1.5rem">
+      <h2>About Ajira Club</h2>
+      <p>Ajira Club is a practical, project-based training hub for aspiring web developers and digital freelancers. Our lessons combine short video lectures, exercises and mentorship.</p>
+    </section>
+
+    <section id="courses" style="margin-bottom:1.5rem">
+      <h2>Popular Courses</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=60" alt="HTML course" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:.75rem">
+          <h3 class="course-title">HTML & CSS Fundamentals</h3>
+          <p style="margin:.4rem 0 .6rem;color:var(--muted)">Build static sites and responsive layouts.</p>
+          <a class="btn" href="new.html">Enroll — $20</a>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=800&q=60" alt="JS course" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:.75rem">
+          <h3 class="course-title">JavaScript Essentials</h3>
+          <p style="margin:.4rem 0 .6rem;color:var(--muted)">Interactive sites, DOM, and ES6+ features.</p>
+          <a class="btn" href="new.html">Enroll — $30</a>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1581093588401-9b0f2f2b8dfa?auto=format&fit=crop&w=800&q=60" alt="Python course" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:.75rem">
+          <h3 class="course-title">Python for Web</h3>
+          <p style="margin:.4rem 0 .6rem;color:var(--muted)">Backend basics, Flask and APIs.</p>
+          <a class="btn" href="new.html">Enroll — $35</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" style="margin-bottom:1.5rem">
+      <h2>Gallery</h2>
+      <div class="grid cols-3 gallery">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="students">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=60" alt="mentor">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=60" alt="coding">
+      </div>
+    </section>
+
+    <section id="enroll" class="card">
+      <h2>Enroll Now</h2>
+      <p>Fill the form and choose a payment method.</p>
+      <form id="enrollForm" onsubmit="handleEnroll(event)">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" required placeholder="Alex Bob">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+        <label for="course">Course</label>
+        <select id="course" name="course">
+          <option>HTML & CSS Fundamentals — $20</option>
+          <option>JavaScript Essentials — $30</option>
+          <option>Python for Web — $35</option>
+        </select>
+
+        <label for="proof">Upload your image (optional)</label>
+        <input id="proof" name="proof" type="file" accept="image/*">
+
+        <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="btn" type="submit">Pay & Enroll</button>
+          <button type="button" onclick="saveDraft()" style="background:transparent;border:1px solid var(--accent);color:var(--accent);padding:.6rem .9rem;border-radius:8px;font-weight:600">Save draft</button>
+        </div>
+      </form>
+
+      <div id="message" style="margin-top:1rem;color:green;font-weight:600"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap">
+      <div style="flex:1;min-width:220px">
+        <h3 style="margin-top:0">Ajira Club</h3>
+        <p style="margin:0;color:#cbd5e1">Practical courses, community support and portfolio projects.</p>
+      </div>
+      <div style="min-width:220px">
+        <h4 style="margin-bottom:.25rem">Contact</h4>
+        <p style="margin:.15rem 0">Email: shedyy708@gmail.com</p>
+        <p style="margin:.15rem 0">WhatsApp: +254 790 524 398</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handleEnroll(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const course = document.getElementById('course').value;
+      // In a real app: upload file, create order on backend and redirect to payment gateway.
+      document.getElementById('message').textContent = `Thanks ${name}! We created a temporary order for "${course}". Check your email and view your timetable.`; 
+      // simulate clearing form
+      e.target.reset();
+    }
+    function saveDraft(){
+      const data = {
+        name:document.getElementById('name').value,
+        email:document.getElementById('email').value,
+        course:document.getElementById('course').value
+      };
+      localStorage.setItem('ajiraDraft', JSON.stringify(data));
+      alert('Draft saved locally in your browser.');
+    }
+    // load draft if any
+    document.addEventListener('DOMContentLoaded',()=>{
+      const d = localStorage.getItem('ajiraDraft');
+      if(d){
+        try{const obj = JSON.parse(d);document.getElementById('name').value = obj.name||'';document.getElementById('email').value = obj.email||'';document.getElementById('course').value = obj.course||'';}catch(e){}
+      }
+    });
+  </script>
+</body>
+</html>
